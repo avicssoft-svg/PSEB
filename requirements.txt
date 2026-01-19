@@ -1,0 +1,54 @@
+google-cloud-documentai
+google-cloud-vision 
+google-generativeai 
+python-dotenv 
+pillow
+
+pdf2image 
+
+
+google-generativeai
+
+# langchain 
+# langchain-google-genai 
+# langchain-openai
+
+# langchain-core
+google-cloud-documentai
+
+tabulate
+openpyxl
+
+scikit-learn
+
+pandas
+vertexai
+
+matplotlib
+
+opencv-python
+
+anthropic
+
+# Azure AI Document Intelligence
+azure-ai-documentintelligence>=1.0.0
+azure-core>=1.28.0
+
+# Image processing
+Pillow>=10.0.0
+PyMuPDF>=1.23.0
+
+
+pandas>=2.0.0
+openpyxl>=3.0.0
+
+# google-cloud-vision 
+google-auth
+
+tiktoken
+
+
+streamlit 
+
+
+ipykernel
